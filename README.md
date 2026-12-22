@@ -2,7 +2,7 @@
 
 A 3D teaching website about the eye, the ear, smell and taste. You travel through the inside of the body: each page is a place along a nerve, and the camera swims from one to the next.
 
-This is the first version. Day 1, The Eye, is open. Days 2 to 7 are being built.
+All seven days are open: the eye, how we see, eye trouble and the ear, hearing and balance, smell and taste, one patient case with a review, and test day. It is still being improved.
 
 ## Open it
 
