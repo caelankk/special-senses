@@ -12,6 +12,8 @@ Open `index.html` in Chrome. Everything is in that one file, so it also works of
 - Left arrow: go back
 - H: home, all seven days
 - F: full screen
+- B: black screen, W: whiteboard notes
+- A number, then Enter: go to that slide
 - Click any underlined word for simple English, Chinese and Vietnamese, with recordings
 - 中文 button: read the whole site in Chinese
 
